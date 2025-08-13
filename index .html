@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <h3>Chapter 21 to 25 </h3>
+
+    <script>
+      //  Chapter 21 to 25
+        // Question 1
+        let firstName = prompt("Enter your first name");
+        let lastName = prompt("Enter your lastName");
+        console.log(firstName+ " " +lastName);
+    </script>
+
+    <script>
+// Question 2
+let userInput = prompt("Enter your Favorite mobile model");
+length = userInput.length;
+document.write("Favorite phone is"  + userInput + "<br>" )
+document.write("length of string:" + userInput.length)
+    </script>
+<br>
+<br>
+
+    <script>
+        // Question 3
+        let word = "Pakistani"
+        let index = word.indexOf("n");
+        document.write("String:" + word +  "<br>");
+        document.write("Index of  'n': " + index);
+    </script>
+<br>
+<br>
+
+  <script>
+    // Question 4
+    let spell = "Hello World";
+    let Index = spell.indexOf('l');
+    document.write("String:" + spell + "<br>");
+    document.write("last Index of 'l':" + Index);
+  </script>
+<br>
+<br>
+  <script>
+    // Question 5
+    let char = "Pakistani";
+    let result = char.indexOf('i');
+    document.write("String:" + char + "<br>");
+    document.write("Character at index 'i' :" + result);
+  </script>
+<br>
+<br>
+<script>
+    // Question 6
+    let Name = "Minha";
+    let Fname = "Muhammad";
+    document.write(Name + " " +Fname);
+</script>
+<br>
+<br>
+<script>
+    // Question 7
+    let name = "Hyder";
+    let ComName = "Islam";
+    let join = "abad";
+    document.write("City:" + name + join +"<br>");
+    document.write("After replacement:" +ComName +join);
+</script>
+<br>
+<br>
+<script>
+    // Question 8
+   var messg = "Ali and Sami are best friend . They play cricket and football together";
+   var newMessg = messg.replace(/and/g, "&");
+   document.write("Original Message:" + messg + "<br><br>");
+   document.write("Updated Message:" + newMessg);
+
+</script>
+<br>
+<br>
+<script>
+    // Question 9
+    let num2 = "472";
+    let Num1 = 472;
+    document.write("Value:" + num2 + "<br>" +"Type:"+ typeof num2   +"<br>" );
+    document.write("Value:"+ Num1 + "<br>" +"Type:"+ typeof Num1 );
+</script>
+ <br>
+ <br>
+ <script>
+    // Question 10
+    let alpah = prompt("Enter your favorite food");
+    let upper = alpah.toLocaleUpperCase();
+    document.write("User input:" + alpah +"<br>");
+    document.write("Upper case:" + upper);
+ </script>
+ <br>
+ <br>
+ <script>
+    // Question 11
+   
+  let text = prompt("Enter your sentence:");
+  let words = text.split(" ");
+  let titleCase = "";
+
+  for (let word of words) {
+    titleCase += word[0].toUpperCase() + word.slice(1).toLowerCase() + " ";
+  }
+
+  document.write("Title Case: " + titleCase.trim());
+
+
+ </script>
+
+ <script>
+    // Question 12
+     let myNum = 35.36;
+    let myString = myNum.toString() .replace(".", "");
+    document.write("Number:" + myNum +"<br>");
+    document.write("Result:" + myString);
+ </script>
+<br>
+<br>
+ <script>
+// Question 13
+let ser = prompt("Enter your name");
+
+if (user.includes('@') || user.includes('.') || ser.includes(',') || ser.includes('!')) {
+  alert("❌ Please enter a valid user");
+} else {
+  alert("✅ Username accepted: " + ser);
+}
+ </script>
+<br>
+<br>
+<script>
+    // Question 14
+  let store = prompt("Welcome to ABC Bakery. What do you want to order, sir/ma'am?");
+  const food = ["cake", "apple pie", "cookie", "chips", "patties"];
+
+  let itemAvailable = false;
+
+  for (let i = 0; i < food.length; i++) {
+    if (store.toLowerCase() === food[i]) {
+      document.write("<strong>" + store + "</strong> is <strong>available</strong> at index <strong>" + i + "</strong> in our bakery.<br>");
+      itemAvailable = true;
+      break;
+    }
+  }
+
+  if (!itemAvailable) {
+    document.write("We are sorry. <strong>" + store + "</strong> is <strong>not available</strong> in our bakery.<br>");
+  }
+  </script>
+  <br>
+   <br>
+   <script>
+    // Question 15
+    let password = prompt("Enter your password")
+    if (password.length < 6){
+        alert("password must be at least 6 character long.")
+    }
+    else if("!isNaN(password[0])"){
+        alert("password should not start with a number.")
+    }
+    else if (!(password.match(/[a-zA-Z]/) && password.match(/[0-9]/))) {
+    alert("Password must contain both letters and numbers.");
+  }
+    else("Password accepted: + password");
+   </script>
+   <br>
+   <br>
+   <script>
+    // Question 16
+    var uniName = "University Of Karachi";
+    var Universityarray = uniName.split("");
+    for(var i = 0; i <Universityarray.length; i++){
+        document.write(Universityarray[i] + "<br>");
+    }
+   </script>
+   <br>
+   <br>
+   <script>
+    // Question 17
+    let Use = prompt("Enter a any Name/Word");
+    let last = User[Use.length -1];
+    document.write("User input:" + Use +"<br>");
+    document.write("Last character of input:" + last);
+   </script>
+   <br>
+   <br>
+   <script>
+    // Question 18
+     var sentence = "The quick brown fox jumps over the lazy dog";
+     var lowerText =  sentence.toLocaleLowerCase();
+     var Word = lowerText.split(" ");
+     var count = 0;
+     for(var i = 0; i < Word.length; i++){
+        if(Word[i] === "the"){
+            count++;
+        }
+     }
+     document.write("Sentence:" + sentence + "<br>");
+     document.write("There are " + count + " occurrence(s) of word 'the'");
+
+   </script>
+   <br>
+   <br>
+   <h1>Chapter 26 to 30</h1>
+   <script>
+    // Question 1
+    var user = +prompt("Enter a Positive integer number")
+    document.write("Number :" + user + "<br>")
+   document.write( "Round of the value :" + Math.round(user) + "<br>");
+   document.write("Floor value :" + Math.floor(user) + "<br>");
+   document.write("Ceil value :" + Math.ceil(user) + "<br>");
+  //  </script>
+  //  <br>
+  //  <br>
+  //  <script>
+    // Question 2
+    var user = +prompt("Enter a negative floating point number")
+    document.write("Number :" + user + "<br>")
+   document.write( "Round of the value :" + Math.round(user) + "<br>");
+   document.write("Floor value of the number :" + Math.floor(user) + "<br>");
+   document.write("Ceil value  of the number:" + Math.ceil(user) + "<br>");
+  //  </script>
+  // <br>
+  // <br>
+  // <script>
+    // Question 3
+     var num = + prompt("Enter a number")
+     var absolute = Math.abs(num);
+     document.write("Absolute value of " + num + " is" + " " + absolute);
+  </script>
+  <br>
+  <br>
+  <script>
+    // Question 4
+     var user1 = +prompt("Enter a random  number")
+     var userRan = Math.floor(Math.random() * 6) + 1;
+     document.write( "Random dice value :" + " " + userRan   );
+  </script>
+  <br>
+  <br>
+  <script>
+    // Question 5
+    var User = +prompt("Enter a number for Head & Tail")
+ var tose= Math.floor(Math.random() * 2);
+ if (tose == 0){
+  document.write("Head")
+ }
+ else{
+  document.write("Tail")
+ }
+  </script>
+  <br>
+  <br>
+  <script>
+    // Question 6
+    var number = + prompt("Enter a number between 1 to 100")
+    var userRandom =  Math.floor(Math.random() *100) + 1
+    document.write("Random number is :"  + userRandom)
+ </script>
+ <br>
+ <br>
+ <script>
+  // Question 7
+  var weight = prompt("Enter your weight");
+   var check = parseFloat(weight)
+   document.write("User weight is  " + " " + check +  "Kilogram");
+ </script>
+ <br>
+ <br>
+ <script>
+  // Question 8
+  var scret = +prompt("Enter a number between 1 to 10")
+   var check = Math.floor(Math.random() *10)+1
+  
+if (check=== scret){
+  alert("Congratulation your number is match")
+
+}
+else{
+  alert("Sorry try again!")
+}
+  
+
+ </script>
+</body>
+</html>
